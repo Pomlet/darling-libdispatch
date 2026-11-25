@@ -6,7 +6,8 @@ endif(COMMAND cmake_policy)
 
 enable_language(C CXX)
 
-add_definitions(-Dtypeof=__typeof__ -ggdb -O0)
+# built at the build type's optimization level; every queue and timer runs here.
+add_definitions(-Dtypeof=__typeof__)
 add_definitions(-DPRIVATE -D__PTHREAD_EXPOSE_INTERNALS__ -D__BLOCKS__ -DDISPATCH_USE_DTRACE=0 -DNeXT_RUNTIME=1 -DNS_RETURNS_INNER_POINTER=
 	-DDISPATCH_USE_INTERNAL_WORKQUEUE=0
 	-DDISPATCH_USE_KEVENT_WORKQUEUE=0
